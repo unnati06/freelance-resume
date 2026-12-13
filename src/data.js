@@ -1,10 +1,10 @@
 // Edit your details here.
 export const profile = {
   name: 'Unnati',
-  tools: '[your tools and languages]',
-  background: '[One or two lines on your background and why you do this work.]',
-  email: '[your email]',
-  links: '[LinkedIn / GitHub]',
+  tools: 'Python, n8n and REST APIs',
+  background: 'I help small teams stop doing by hand what a script can do for them.',
+  email: 'aanchalsrivastava9675@gmail.com',
+  links: 'https://github.com/unnati06',
 }
 
 export const flow = ['New enquiry', 'Saved to CRM', 'Reply sent', 'Team notified']

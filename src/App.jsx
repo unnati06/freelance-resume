@@ -17,7 +17,7 @@ function Items({ list }) {
 export default function App() {
   return (
     <main>
-      <h1>{profile.name}: I take repetitive work off your team’s plate</h1>
+      <h1>Hi there, I take repetitive work off your team’s plate</h1>
       <p>Automations, API integrations and AI tools for brands and early-stage startups.</p>
       <p><a href="#contact">Tell me your most annoying task</a></p>
       <div className="flow">
